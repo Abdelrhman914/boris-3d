@@ -1,0 +1,12 @@
+# Render.com blueprint — free Docker web service, permanent URL, WebSockets supported.
+services:
+  - type: web
+    name: neon-apex
+    runtime: docker
+    plan: free
+    dockerfilePath: ./Dockerfile
+    healthCheckPath: /healthz
+    autoDeploy: true
+    envVars:
+      - key: PORT
+        value: 8080
